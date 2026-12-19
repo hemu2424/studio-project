@@ -1,0 +1,6 @@
+node_modules/
+src/generated/
+.next/
+package-lock.json
+public/fonts/
+prisma/migrations/
